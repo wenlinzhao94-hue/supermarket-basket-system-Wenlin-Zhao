@@ -1,0 +1,26 @@
+metric,value
+duplicate_mode,preserve
+duplicate_mode_description,Preserve repeated records (default)
+raw_records,38765
+valid_records,38765
+rejected_records,0
+missing_values,0
+invalid_dates,0
+invalid_member_numbers,0
+missing_item_names,0
+exact_duplicate_records,759
+records_name_standardised,823
+unique_items_before_standardisation,167
+unique_items_after_standardisation,167
+retained_records,38765
+retained_records_if_preserve,38765
+retained_records_if_remove,38006
+basket_item_rows,38006
+unique_members,3898
+unique_items,167
+unique_baskets,14963
+date_min,2014-01-01
+date_max,2015-12-30
+missing_values_by_column.Member_number,0
+missing_values_by_column.Date,0
+missing_values_by_column.itemDescription,0

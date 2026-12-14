@@ -1,0 +1,168 @@
+item_name,purchase_records,baskets_containing,basket_percentage
+whole milk,2502,2363,15.79
+other vegetables,1898,1827,12.21
+rolls/buns,1716,1646,11.0
+soda,1514,1453,9.71
+yogurt,1334,1285,8.59
+root vegetables,1071,1041,6.96
+tropical fruit,1032,1014,6.78
+bottled water,933,908,6.07
+sausage,924,903,6.03
+citrus fruit,812,795,5.31
+pastry,785,774,5.17
+pip fruit,744,734,4.91
+shopping bags,731,712,4.76
+canned beer,717,702,4.69
+bottled beer,687,678,4.53
+whipped/sour cream,662,654,4.37
+newspapers,596,582,3.89
+frankfurter,580,565,3.78
+brown bread,571,563,3.76
+domestic eggs,566,555,3.71
+pork,566,555,3.71
+butter,534,527,3.52
+fruit/vegetable juice,518,509,3.4
+beef,516,508,3.4
+curd,514,504,3.37
+margarine,491,482,3.22
+coffee,476,473,3.16
+frozen vegetables,425,419,2.8
+chicken,422,417,2.79
+white bread,362,359,2.4
+cream cheese,358,354,2.37
+chocolate,357,353,2.36
+dessert,356,353,2.36
+napkins,335,331,2.21
+berries,327,326,2.18
+hamburger meat,327,327,2.19
+uht-milk,323,320,2.14
+onions,305,303,2.02
+salty snack,283,281,1.88
+waffles,280,277,1.85
+long life bakery product,269,268,1.79
+sugar,265,265,1.77
+butter milk,263,263,1.76
+ham,256,256,1.71
+meat,254,252,1.68
+frozen meals,252,251,1.68
+beverages,251,248,1.66
+specialty chocolate,240,239,1.6
+misc. beverages,238,236,1.58
+ice cream,227,227,1.52
+oil,225,223,1.49
+grapes,220,216,1.44
+hard cheese,220,220,1.47
+candy,219,215,1.44
+sliced cheese,212,210,1.4
+specialty bar,210,209,1.4
+hygiene articles,208,205,1.37
+chewing gum,181,180,1.2
+cat food,177,177,1.18
+white wine,176,175,1.17
+herbs,159,158,1.06
+red/blush wine,157,157,1.05
+processed cheese,152,152,1.02
+soft cheese,152,150,1.0
+flour,146,146,0.98
+semi-finished bread,142,142,0.95
+dishes,135,135,0.9
+pickled vegetables,134,134,0.9
+detergent,130,129,0.86
+packaged fruit/vegetables,128,127,0.85
+baking powder,122,121,0.81
+pasta,121,121,0.81
+pot plants,118,117,0.78
+canned fish,116,115,0.77
+seasonal products,106,106,0.71
+liquor,103,103,0.69
+frozen fish,102,102,0.68
+spread cheese,100,100,0.67
+condensed milk,98,98,0.65
+cake bar,93,92,0.61
+frozen dessert,92,92,0.61
+mustard,92,92,0.61
+salt,89,89,0.59
+pet care,85,85,0.57
+canned vegetables,82,82,0.55
+roll products,82,82,0.55
+turkey,80,80,0.53
+photo/film,79,79,0.53
+mayonnaise,75,75,0.5
+cling film/bags,74,74,0.49
+dish cleaner,73,73,0.49
+frozen potato products,72,72,0.48
+specialty cheese,72,72,0.48
+flower (seeds),70,69,0.46
+sweet spreads,69,68,0.45
+dog food,67,67,0.45
+liquor (appetizer),67,67,0.45
+candles,66,66,0.44
+finished products,64,64,0.43
+instant coffee,61,59,0.39
+chocolate marshmallow,60,60,0.4
+instant food products,60,60,0.4
+zwieback,60,60,0.4
+vinegar,51,51,0.34
+liver loaf,50,50,0.33
+rice,49,49,0.33
+popcorn,48,48,0.32
+soups,48,48,0.32
+curd cheese,46,46,0.31
+sparkling wine,46,46,0.31
+house keeping products,45,45,0.3
+sauces,44,44,0.29
+cereals,42,42,0.28
+softener,41,41,0.27
+female sanitary products,40,40,0.27
+spices,40,40,0.27
+brandy,38,38,0.25
+male cosmetics,37,37,0.25
+meat spreads,35,35,0.23
+jam,34,34,0.23
+dental care,33,33,0.22
+nuts/prunes,33,33,0.22
+ketchup,32,32,0.21
+rum,32,32,0.21
+cleaner,31,31,0.21
+kitchen towels,30,30,0.2
+artif. sweetener,29,29,0.19
+fish,29,29,0.19
+light bulbs,29,29,0.19
+specialty fat,29,29,0.19
+snack products,27,27,0.18
+tea,27,27,0.18
+potato products,23,23,0.15
+abrasive cleaner,22,22,0.15
+nut snack,22,22,0.15
+organic sausage,22,22,0.15
+tidbits,22,22,0.15
+canned fruit,21,21,0.14
+syrup,21,21,0.14
+skin care,20,20,0.13
+soap,20,20,0.13
+prosecco,19,19,0.13
+bathroom cleaner,17,17,0.11
+cookware,17,17,0.11
+pudding powder,17,17,0.11
+cocoa drinks,16,16,0.11
+flower soil/fertilizer,16,16,0.11
+cooking chocolate,15,15,0.1
+ready soups,15,15,0.1
+honey,13,13,0.09
+cream,12,12,0.08
+frozen fruits,11,11,0.07
+specialty vegetables,11,11,0.07
+organic products,10,10,0.07
+decalcifier,9,9,0.06
+hair spray,9,9,0.06
+liqueur,9,9,0.06
+whisky,8,8,0.05
+salad dressing,6,6,0.04
+frozen chicken,5,5,0.03
+make up remover,5,5,0.03
+rubbing alcohol,5,5,0.03
+toilet cleaner,5,5,0.03
+bags,4,4,0.03
+baby cosmetics,3,3,0.02
+kitchen utensil,1,1,0.01
+preservation products,1,1,0.01

@@ -1,0 +1,121 @@
+rank,selected_item,related_item,cooccurrence_count,support,confidence,lift,sort_by,min_cooccurrence,seconds
+1,whole milk,other vegetables,222,0.014837,0.093948,0.76943,cooccurrence,1,0.000747
+2,whole milk,rolls/buns,209,0.013968,0.088447,0.804028,cooccurrence,1,0.000747
+3,whole milk,soda,174,0.011629,0.073635,0.758296,cooccurrence,1,0.000747
+4,whole milk,yogurt,167,0.011161,0.070673,0.82294,cooccurrence,1,0.000747
+5,whole milk,sausage,134,0.008955,0.056708,0.939663,cooccurrence,1,0.000747
+6,whole milk,tropical fruit,123,0.00822,0.052052,0.768108,cooccurrence,1,0.000747
+7,whole milk,root vegetables,113,0.007552,0.047821,0.687357,cooccurrence,1,0.000747
+8,whole milk,bottled beer,107,0.007151,0.045281,0.99933,cooccurrence,1,0.000747
+9,whole milk,bottled water,107,0.007151,0.045281,0.746196,cooccurrence,1,0.000747
+10,whole milk,citrus fruit,107,0.007151,0.045281,0.852259,cooccurrence,1,0.000747
+1,whole milk,other vegetables,222,0.014837,0.093948,0.76943,confidence,1,0.000605
+2,whole milk,rolls/buns,209,0.013968,0.088447,0.804028,confidence,1,0.000605
+3,whole milk,soda,174,0.011629,0.073635,0.758296,confidence,1,0.000605
+4,whole milk,yogurt,167,0.011161,0.070673,0.82294,confidence,1,0.000605
+5,whole milk,sausage,134,0.008955,0.056708,0.939663,confidence,1,0.000605
+6,whole milk,tropical fruit,123,0.00822,0.052052,0.768108,confidence,1,0.000605
+7,whole milk,root vegetables,113,0.007552,0.047821,0.687357,confidence,1,0.000605
+8,whole milk,bottled beer,107,0.007151,0.045281,0.99933,confidence,1,0.000605
+9,whole milk,bottled water,107,0.007151,0.045281,0.746196,confidence,1,0.000605
+10,whole milk,citrus fruit,107,0.007151,0.045281,0.852259,confidence,1,0.000605
+1,whole milk,semi-finished bread,25,0.001671,0.01058,1.114825,lift,20,0.000539
+2,whole milk,detergent,21,0.001403,0.008887,1.030824,lift,20,0.000539
+3,whole milk,ham,41,0.00274,0.017351,1.014142,lift,20,0.000539
+4,whole milk,bottled beer,107,0.007151,0.045281,0.99933,lift,20,0.000539
+5,whole milk,candy,32,0.002139,0.013542,0.942468,lift,20,0.000539
+6,whole milk,sausage,134,0.008955,0.056708,0.939663,lift,20,0.000539
+7,whole milk,onions,44,0.002941,0.01862,0.919528,lift,20,0.000539
+8,whole milk,processed cheese,22,0.00147,0.00931,0.916503,lift,20,0.000539
+9,whole milk,newspapers,84,0.005614,0.035548,0.913926,lift,20,0.000539
+10,whole milk,domestic eggs,79,0.00528,0.033432,0.901341,lift,20,0.000539
+1,other vegetables,whole milk,222,0.014837,0.121511,0.76943,cooccurrence,1,0.000541
+2,other vegetables,rolls/buns,158,0.010559,0.086481,0.786154,cooccurrence,1,0.000541
+3,other vegetables,soda,145,0.009691,0.079365,0.817302,cooccurrence,1,0.000541
+4,other vegetables,yogurt,121,0.008087,0.066229,0.771192,cooccurrence,1,0.000541
+5,other vegetables,tropical fruit,94,0.006282,0.05145,0.759224,cooccurrence,1,0.000541
+6,other vegetables,sausage,90,0.006015,0.049261,0.816272,cooccurrence,1,0.000541
+7,other vegetables,bottled water,82,0.00548,0.044882,0.739619,cooccurrence,1,0.000541
+8,other vegetables,root vegetables,79,0.00528,0.04324,0.621522,cooccurrence,1,0.000541
+9,other vegetables,frankfurter,77,0.005146,0.042146,1.11615,cooccurrence,1,0.000541
+10,other vegetables,pip fruit,74,0.004946,0.040504,0.825688,cooccurrence,1,0.000541
+1,other vegetables,whole milk,222,0.014837,0.121511,0.76943,confidence,1,0.000584
+2,other vegetables,rolls/buns,158,0.010559,0.086481,0.786154,confidence,1,0.000584
+3,other vegetables,soda,145,0.009691,0.079365,0.817302,confidence,1,0.000584
+4,other vegetables,yogurt,121,0.008087,0.066229,0.771192,confidence,1,0.000584
+5,other vegetables,tropical fruit,94,0.006282,0.05145,0.759224,confidence,1,0.000584
+6,other vegetables,sausage,90,0.006015,0.049261,0.816272,confidence,1,0.000584
+7,other vegetables,bottled water,82,0.00548,0.044882,0.739619,confidence,1,0.000584
+8,other vegetables,root vegetables,79,0.00528,0.04324,0.621522,confidence,1,0.000584
+9,other vegetables,frankfurter,77,0.005146,0.042146,1.11615,confidence,1,0.000584
+10,other vegetables,pip fruit,74,0.004946,0.040504,0.825688,confidence,1,0.000584
+1,other vegetables,frankfurter,77,0.005146,0.042146,1.11615,lift,20,0.000533
+2,other vegetables,frozen meals,32,0.002139,0.017515,1.044134,lift,20,0.000533
+3,other vegetables,meat,32,0.002139,0.017515,1.039991,lift,20,0.000533
+4,other vegetables,berries,40,0.002673,0.021894,1.004899,lift,20,0.000533
+5,other vegetables,oil,27,0.001804,0.014778,0.991606,lift,20,0.000533
+6,other vegetables,specialty bar,25,0.001671,0.013684,0.979657,lift,20,0.000533
+7,other vegetables,salty snack,33,0.002205,0.018062,0.961807,lift,20,0.000533
+8,other vegetables,hard cheese,25,0.001671,0.013684,0.930674,lift,20,0.000533
+9,other vegetables,frozen vegetables,47,0.003141,0.025725,0.918679,lift,20,0.000533
+10,other vegetables,grapes,24,0.001604,0.013136,0.909992,lift,20,0.000533
+1,rolls/buns,whole milk,209,0.013968,0.126974,0.804028,cooccurrence,1,0.000606
+2,rolls/buns,other vegetables,158,0.010559,0.09599,0.786154,cooccurrence,1,0.000606
+3,rolls/buns,soda,121,0.008087,0.073512,0.757022,cooccurrence,1,0.000606
+4,rolls/buns,yogurt,117,0.007819,0.071081,0.827697,cooccurrence,1,0.000606
+5,rolls/buns,tropical fruit,91,0.006082,0.055286,0.815816,cooccurrence,1,0.000606
+6,rolls/buns,root vegetables,86,0.005748,0.052248,0.750994,cooccurrence,1,0.000606
+7,rolls/buns,sausage,80,0.005347,0.048603,0.805362,cooccurrence,1,0.000606
+8,rolls/buns,pip fruit,74,0.004946,0.044957,0.916483,cooccurrence,1,0.000606
+9,rolls/buns,shopping bags,71,0.004745,0.043135,0.906499,cooccurrence,1,0.000606
+10,rolls/buns,bottled water,70,0.004678,0.042527,0.700811,cooccurrence,1,0.000606
+1,rolls/buns,whole milk,209,0.013968,0.126974,0.804028,confidence,1,0.000492
+2,rolls/buns,other vegetables,158,0.010559,0.09599,0.786154,confidence,1,0.000492
+3,rolls/buns,soda,121,0.008087,0.073512,0.757022,confidence,1,0.000492
+4,rolls/buns,yogurt,117,0.007819,0.071081,0.827697,confidence,1,0.000492
+5,rolls/buns,tropical fruit,91,0.006082,0.055286,0.815816,confidence,1,0.000492
+6,rolls/buns,root vegetables,86,0.005748,0.052248,0.750994,confidence,1,0.000492
+7,rolls/buns,sausage,80,0.005347,0.048603,0.805362,confidence,1,0.000492
+8,rolls/buns,pip fruit,74,0.004946,0.044957,0.916483,confidence,1,0.000492
+9,rolls/buns,shopping bags,71,0.004745,0.043135,0.906499,confidence,1,0.000492
+10,rolls/buns,bottled water,70,0.004678,0.042527,0.700811,confidence,1,0.000492
+1,rolls/buns,processed cheese,22,0.00147,0.013366,1.315734,lift,20,0.000522
+2,rolls/buns,red/blush wine,20,0.001337,0.012151,1.158028,lift,20,0.000522
+3,rolls/buns,chocolate,42,0.002807,0.025516,1.081592,lift,20,0.000522
+4,rolls/buns,ice cream,26,0.001738,0.015796,1.041205,lift,20,0.000522
+5,rolls/buns,hard cheese,25,0.001671,0.015188,1.033014,lift,20,0.000522
+6,rolls/buns,fruit/vegetable juice,56,0.003743,0.034022,1.000136,lift,20,0.000522
+7,rolls/buns,salty snack,29,0.001938,0.017618,0.938168,lift,20,0.000522
+8,rolls/buns,chicken,43,0.002874,0.026124,0.937392,lift,20,0.000522
+9,rolls/buns,candy,22,0.00147,0.013366,0.930193,lift,20,0.000522
+10,rolls/buns,pip fruit,74,0.004946,0.044957,0.916483,lift,20,0.000522
+1,soda,whole milk,174,0.011629,0.119752,0.758296,cooccurrence,1,0.000616
+2,soda,other vegetables,145,0.009691,0.099794,0.817302,cooccurrence,1,0.000616
+3,soda,rolls/buns,121,0.008087,0.083276,0.757022,cooccurrence,1,0.000616
+4,soda,sausage,89,0.005948,0.061253,1.014975,cooccurrence,1,0.000616
+5,soda,yogurt,87,0.005814,0.059876,0.697219,cooccurrence,1,0.000616
+6,soda,tropical fruit,81,0.005413,0.055747,0.822622,cooccurrence,1,0.000616
+7,soda,root vegetables,79,0.00528,0.05437,0.781501,cooccurrence,1,0.000616
+8,soda,bottled water,72,0.004812,0.049553,0.816582,cooccurrence,1,0.000616
+9,soda,shopping bags,66,0.004411,0.045423,0.95459,cooccurrence,1,0.000616
+10,soda,pastry,61,0.004077,0.041982,0.8116,cooccurrence,1,0.000616
+1,soda,whole milk,174,0.011629,0.119752,0.758296,confidence,1,0.000564
+2,soda,other vegetables,145,0.009691,0.099794,0.817302,confidence,1,0.000564
+3,soda,rolls/buns,121,0.008087,0.083276,0.757022,confidence,1,0.000564
+4,soda,sausage,89,0.005948,0.061253,1.014975,confidence,1,0.000564
+5,soda,yogurt,87,0.005814,0.059876,0.697219,confidence,1,0.000564
+6,soda,tropical fruit,81,0.005413,0.055747,0.822622,confidence,1,0.000564
+7,soda,root vegetables,79,0.00528,0.05437,0.781501,confidence,1,0.000564
+8,soda,bottled water,72,0.004812,0.049553,0.816582,confidence,1,0.000564
+9,soda,shopping bags,66,0.004411,0.045423,0.95459,confidence,1,0.000564
+10,soda,pastry,61,0.004077,0.041982,0.8116,confidence,1,0.000564
+1,soda,oil,27,0.001804,0.018582,1.246844,lift,20,0.000462
+2,soda,beverages,28,0.001871,0.01927,1.162678,lift,20,0.000462
+3,soda,sausage,89,0.005948,0.061253,1.014975,lift,20,0.000462
+4,soda,grapes,21,0.001403,0.014453,1.001195,lift,20,0.000462
+5,soda,shopping bags,66,0.004411,0.045423,0.95459,lift,20,0.000462
+6,soda,frozen meals,23,0.001537,0.015829,0.943642,lift,20,0.000462
+7,soda,butter,47,0.003141,0.032347,0.918418,lift,20,0.000462
+8,soda,specialty chocolate,21,0.001403,0.014453,0.904846,lift,20,0.000462
+9,soda,curd,42,0.002807,0.028906,0.858167,lift,20,0.000462
+10,soda,frankfurter,46,0.003074,0.031659,0.838422,lift,20,0.000462

@@ -1,0 +1,37 @@
+check,independent_baseline,computed_by_system,result
+observed_records,38765,38765,MATCH
+rejected_records,0,0,MATCH
+unique_members,3898,3898,MATCH
+unique_items,167,167,MATCH
+total_baskets,14963,14963,MATCH
+exact_duplicate_records,759,759,MATCH
+basket_item_rows,38006,38006,MATCH
+records_name_standardised,823,823,MATCH
+average_basket_size,2.5907,2.5907,MATCH
+min_basket_size,2,2,MATCH
+max_basket_size,11,11,MATCH
+date_min,2014-01-01,2014-01-01,MATCH
+date_max,2015-12-30,2015-12-30,MATCH
+graph_nodes,167,167,MATCH
+graph_edges,6260,6260,MATCH
+top item 1,whole milk = 2502,whole milk = 2502,MATCH
+top item 2,other vegetables = 1898,other vegetables = 1898,MATCH
+top item 3,rolls/buns = 1716,rolls/buns = 1716,MATCH
+top item 4,soda = 1514,soda = 1514,MATCH
+top item 5,yogurt = 1334,yogurt = 1334,MATCH
+top pair 1,other vegetables + whole milk = 222,other vegetables + whole milk = 222,MATCH
+top pair 2,rolls/buns + whole milk = 209,rolls/buns + whole milk = 209,MATCH
+top pair 3,soda + whole milk = 174,soda + whole milk = 174,MATCH
+top pair 4,whole milk + yogurt = 167,whole milk + yogurt = 167,MATCH
+top pair 5,other vegetables + rolls/buns = 158,other vegetables + rolls/buns = 158,MATCH
+lift(whole milk -> other vegetables),0.76943,0.76943,MATCH
+matrix shape,14963x167,14963x167,MATCH
+SQL self-join pairs = graph edges (all pairs),True,True,MATCH
+matrix 1s = basket-item rows,38006,38006,MATCH
+matrix rows = baskets,14963,14963,MATCH
+matrix columns = graph nodes,167,167,MATCH
+SQLite integrity_check,ok,ok,MATCH
+foreign-key violations,0,0,MATCH
+matrix values only 0/1,True,True,MATCH
+matrix has no identifier column,True,True,MATCH
+source CSV unchanged by the run (SHA-256),009a65ac0b8d8679b2a3fbc6c491aea307a42ad928f348c5add75e899c9c54fd,009a65ac0b8d8679b2a3fbc6c491aea307a42ad928f348c5add75e899c9c54fd,MATCH

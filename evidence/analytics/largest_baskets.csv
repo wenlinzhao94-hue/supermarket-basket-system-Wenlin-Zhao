@@ -1,0 +1,6 @@
+basket_id,member_id,transaction_date,basket_size,distinct_items,items
+B1780-20150712,1780,2015-07-12,11,10,"beverages x1, curd x2, newspapers x1, other vegetables x1, pip fruit x1, rolls/buns x1, sausage x1, soft cheese x1, specialty bar x1, yogurt x1"
+B1290-20150424,1290,2015-04-24,9,9,"cat food x1, frankfurter x1, frozen meals x1, margarine x1, misc. beverages x1, other vegetables x1, sausage x1, whole milk x1, yogurt x1"
+B1366-20150529,1366,2015-05-29,9,9,"beef x1, cake bar x1, candles x1, curd x1, flour x1, rolls/buns x1, tropical fruit x1, whipped/sour cream x1, whole milk x1"
+B1669-20150819,1669,2015-08-19,9,9,"domestic eggs x1, other vegetables x1, pork x1, root vegetables x1, sausage x1, shopping bags x1, soda x1, vinegar x1, whole milk x1"
+B1757-20150615,1757,2015-06-15,9,9,"canned beer x1, curd x1, finished products x1, frankfurter x1, hamburger meat x1, packaged fruit/vegetables x1, sweet spreads x1, whipped/sour cream x1, white bread x1"

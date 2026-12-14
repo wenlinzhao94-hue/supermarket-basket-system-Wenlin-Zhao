@@ -1,0 +1,220 @@
+{
+  "generated_at": "2026-12-12T18:07:07",
+  "data_source": "csv",
+  "duplicate_mode": "preserve",
+  "source_name": "Supermarket_dataset_PAI.csv",
+  "source_sha256": "009a65ac0b8d8679b2a3fbc6c491aea307a42ad928f348c5add75e899c9c54fd",
+  "evidence_database": "temporary database, deleted after the run (the user database is not used)",
+  "data_version": 1,
+  "table_counts": {
+    "members": 3898,
+    "items": 167,
+    "transactions": 14963,
+    "basket_items": 38006,
+    "import_history": 1,
+    "app_metadata": 4
+  },
+  "python": "3.11.18",
+  "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+  "packages": {
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.2",
+    "networkx": "3.6.1",
+    "streamlit": "1.68.0"
+  },
+  "not_generated": [],
+  "verification_passed": true,
+  "lift_whole_milk_other_vegetables": 0.7694304712706218,
+  "charts": [
+    "01_top_items.png",
+    "02_monthly_basket_activity.png",
+    "03_top_members.png",
+    "04_basket_size_distribution.png",
+    "05_item_combinations.png",
+    "06_cooccurrence_network.png",
+    "07_strongest_relationships_network.png",
+    "08_whole_milk_monthly_trend.png"
+  ],
+  "generated_files": [
+    {
+      "path": "exports/ai_ready_basket_matrix.csv",
+      "sha256": "0429249a0f50f1a77bb706d367f1e6fe9ae40671bda5e947721a53f7dc7caa55",
+      "bytes": 5224099
+    },
+    {
+      "path": "exports/cleaned_supermarket_data.csv",
+      "sha256": "832659af05d4b4694ee2bb98cb5d67ab30ff8e6b33160b1a683c45a8466f5ecd",
+      "bytes": 1867060
+    },
+    {
+      "path": "exports/rejected_records.csv",
+      "sha256": "ed60c9ee6a912132f957535159f73869c945b41691ef99bf4c69a8934c7a0a4d",
+      "bytes": 63
+    },
+    {
+      "path": "charts/01_top_items.png",
+      "sha256": "604093bb4f8a7d4467c67091a7531ba8a7d20cd54e63505b7f6813fb0e449351",
+      "bytes": 187658
+    },
+    {
+      "path": "charts/02_monthly_basket_activity.png",
+      "sha256": "5cbb6e2767ce44891e809ccf9af389127fdeeef9bbdef731dfb3cfef3eec1928",
+      "bytes": 258221
+    },
+    {
+      "path": "charts/03_top_members.png",
+      "sha256": "5301a66b79ad63269d50eefb71a4000b0aabe0799950c5b9f3ad59c973fbf6a9",
+      "bytes": 140335
+    },
+    {
+      "path": "charts/04_basket_size_distribution.png",
+      "sha256": "7096f2c199cd0e8881949d4a1784e53208e266e1e8246038046752d503210304",
+      "bytes": 171344
+    },
+    {
+      "path": "charts/05_item_combinations.png",
+      "sha256": "f82fcb7e8efb50a7893cf3195d873ec0fe0b478bbd55a9fb6817e2f0805ea9c1",
+      "bytes": 233242
+    },
+    {
+      "path": "charts/06_cooccurrence_network.png",
+      "sha256": "42bce958e4ffbb36d0e06048def7234201a47aa83134f6c32d48177b221b78d3",
+      "bytes": 351759
+    },
+    {
+      "path": "charts/07_strongest_relationships_network.png",
+      "sha256": "fd465d000e291c33ba00a88acbdc2d6f08b0dcf97a942765cfd773518312b1bd",
+      "bytes": 439550
+    },
+    {
+      "path": "charts/08_whole_milk_monthly_trend.png",
+      "sha256": "e98921e48e34ad0962973221029a4b1b32cc583a283cd71a426d365a7d1d088c",
+      "bytes": 262165
+    },
+    {
+      "path": "evidence/algorithm/graph_build_benchmark.csv",
+      "sha256": "cdb89edddb7775d5f57039ef664799c6ad97d3e3e295073a1c674625e699cd9f",
+      "bytes": 294
+    },
+    {
+      "path": "evidence/algorithm/graph_top_pairs.csv",
+      "sha256": "13adb8fa4994f11c307c2989ff87439cae43d82f344cdaaaf7af282aea188827",
+      "bytes": 707
+    },
+    {
+      "path": "evidence/algorithm/recommendations.csv",
+      "sha256": "06444ee6998b60b13837f122367bb23ce30f7d32743db8ecb2023bdd0c1af83b",
+      "bytes": 9167
+    },
+    {
+      "path": "evidence/analysis_results.md",
+      "sha256": "878fe825a978436730b8f85684f211512702901a35701bcaa2ed24bc87444fd3",
+      "bytes": 15859
+    },
+    {
+      "path": "evidence/analytics/basket_size_distribution.csv",
+      "sha256": "21890b39b6a33ad7a918d7d13d1b3c364bc17f16e42c1e507184d41a185eef18",
+      "bytes": 137
+    },
+    {
+      "path": "evidence/analytics/daily_activity.csv",
+      "sha256": "73185f319bdd2c7c62a3ae29805b55d00bb4eaa03e496fc2fe51d6e686f0f0c2",
+      "bytes": 16077
+    },
+    {
+      "path": "evidence/analytics/distinct_items_distribution.csv",
+      "sha256": "ce0d228bf3b967c59dcab1020d4ee801c4f150619e31811bf3ed6723a7fc8146",
+      "bytes": 151
+    },
+    {
+      "path": "evidence/analytics/item_pairs_sql_top20.csv",
+      "sha256": "13adb8fa4994f11c307c2989ff87439cae43d82f344cdaaaf7af282aea188827",
+      "bytes": 707
+    },
+    {
+      "path": "evidence/analytics/item_popularity.csv",
+      "sha256": "5a1b3663b5563ee35f43eb017bc193e3c1750aec322986d5018f6dfc0928ba8c",
+      "bytes": 4030
+    },
+    {
+      "path": "evidence/analytics/largest_baskets.csv",
+      "sha256": "efb88574b99a3b320d14d72db36c70131bba757d4bad6a7055f211180d37881d",
+      "bytes": 964
+    },
+    {
+      "path": "evidence/analytics/least_frequent_items.csv",
+      "sha256": "4b6b9d2759aca4a242d0ad36eeaf73c348ebbbadb7ba72a13bede85f83763eb4",
+      "bytes": 296
+    },
+    {
+      "path": "evidence/analytics/member_activity_top20.csv",
+      "sha256": "77b66dc4947b83e7666aa53bfc4097dbdf77916375b4e251f0c3e58ee111c094",
+      "bytes": 897
+    },
+    {
+      "path": "evidence/analytics/monthly_activity.csv",
+      "sha256": "362bcea96f79e9fcbd423cf946c83a9263454911ff982d848f5281ee921fa58e",
+      "bytes": 682
+    },
+    {
+      "path": "evidence/analytics/overview_statistics.csv",
+      "sha256": "278b7538e4dfa97138bc931924232d8f760a1bccd74c0d234450a7feb07f0f8d",
+      "bytes": 280
+    },
+    {
+      "path": "evidence/analytics/repeat_purchase_by_item.csv",
+      "sha256": "100966b15a1c8538d28d34e02a9da1c6857e24c322b31bb38b2bc20cdd8ba693",
+      "bytes": 4632
+    },
+    {
+      "path": "evidence/analytics/repeat_purchase_summary.csv",
+      "sha256": "6b8675d3db0809fc6946fcf262c642b0b60ff7eefd6557e02e9944d0dff6b518",
+      "bytes": 229
+    },
+    {
+      "path": "evidence/analytics/repeat_purchases_top20.csv",
+      "sha256": "6a92a68f27531132e38b324b4e233b030cbe48f10f9b9d2f23f8acfad179d4f1",
+      "bytes": 917
+    },
+    {
+      "path": "evidence/analytics/whole_milk_monthly_trend.csv",
+      "sha256": "b22f802731a5c9056b6a19eede1aa48c92d81c8580d984be7cbac46dbb19b781",
+      "bytes": 674
+    },
+    {
+      "path": "evidence/analytics/yearly_comparison.csv",
+      "sha256": "92944c8a47e9b8800f3cec12c5f8219f30dfbab8e5344d13351a3e683da39418",
+      "bytes": 141
+    },
+    {
+      "path": "evidence/baseline_verification.csv",
+      "sha256": "edf1778604ebb020b4d73b06bd469db032cd34eda932c45631c0c9f8047898dd",
+      "bytes": 1809
+    },
+    {
+      "path": "evidence/cleaning_report.csv",
+      "sha256": "8ab271606d0ae6d2aba2ca86a2a2af408899280e2b2bf59d9dc6173972e09ff7",
+      "bytes": 701
+    },
+    {
+      "path": "evidence/cleaning_report.json",
+      "sha256": "112a5210c300c647fe33edc43bd69fd6aced69ab1592070f82c4dbe9b9cc127c",
+      "bytes": 815
+    },
+    {
+      "path": "evidence/duplicate_mode_comparison.csv",
+      "sha256": "b36e31fea8c75f41067bf878e0dd5d2ea2b0e1e70a6027b8a41d3f42d019b331",
+      "bytes": 239
+    },
+    {
+      "path": "evidence/standardised_item_names.csv",
+      "sha256": "a132ab34000159fdc1e5068dd046c273553ea93892874ad5ceceb28d8e3986b2",
+      "bytes": 96
+    }
+  ],
+  "removed_stale_files": [],
+  "kept_modified_files": [],
+  "preserved_user_files": [],
+  "status": "complete"
+}

@@ -1,0 +1,372 @@
+2026-12-10 20:49:25 | INFO     | STARTUP          | Schema ready at 'supermarket.db'.
+2026-12-10 20:49:25 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-10 20:49:25 | INFO     | DATA_CLEAN       | mode=preserve raw=38765 retained=38765 rejected=0 duplicates=759 baskets=14963
+2026-12-10 20:49:26 | INFO     | DATA_IMPORT      | Imported 'Supermarket_dataset_PAI.csv' (preserve mode): {'members': 3898, 'items': 167, 'transactions': 14963, 'basket_items': 38006, 'observed_records': 38765}
+2026-12-10 20:49:26 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-10 20:49:26 | INFO     | DATA_CLEAN       | mode=preserve raw=38765 retained=38765 rejected=0 duplicates=759 baskets=14963
+2026-12-10 20:49:26 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-10 20:49:26 | INFO     | DATA_CLEAN       | mode=remove raw=38765 retained=38006 rejected=0 duplicates=759 baskets=14963
+2026-12-10 20:49:26 | INFO     | EXPORT           | Exported 38765 rows to cleaned_supermarket_data.csv.
+2026-12-10 20:49:26 | INFO     | EXPORT           | Exported 0 rows to rejected_records.csv.
+2026-12-10 20:49:26 | INFO     | EXPORT           | Exported 25 rows to cleaning_report.csv.
+2026-12-10 20:49:26 | INFO     | EXPORT           | Exported 2 rows to duplicate_mode_comparison.csv.
+2026-12-10 20:49:26 | INFO     | EXPORT           | Exported 4 rows to standardised_item_names.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 12 rows to overview_statistics.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 167 rows to item_popularity.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 10 rows to least_frequent_items.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 20 rows to member_activity_top20.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 24 rows to monthly_activity.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 2 rows to yearly_comparison.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 729 rows to daily_activity.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 9 rows to basket_size_distribution.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 10 rows to distinct_items_distribution.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 5 rows to largest_baskets.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 20 rows to repeat_purchases_top20.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 167 rows to repeat_purchase_by_item.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 8 rows to repeat_purchase_summary.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 24 rows to whole_milk_monthly_trend.csv.
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 20 rows to item_pairs_sql_top20.csv.
+2026-12-10 20:49:27 | INFO     | ALGORITHM        | Graph built: nodes=167 edges=6260 baskets=14963 load=0.1008s build=0.0454s
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 20 rows to graph_top_pairs.csv.
+2026-12-10 20:49:27 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.000781s
+2026-12-10 20:49:27 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=confidence min=1 neighbours=155 returned=10 time=0.000665s
+2026-12-10 20:49:27 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=lift min=20 neighbours=155 returned=10 time=0.000576s
+2026-12-10 20:49:27 | INFO     | ALGORITHM        | Recommendation for 'yogurt': k=10 sort=cooccurrence min=1 neighbours=146 returned=10 time=0.000622s
+2026-12-10 20:49:27 | INFO     | ALGORITHM        | Recommendation for 'yogurt': k=10 sort=confidence min=1 neighbours=146 returned=10 time=0.000555s
+2026-12-10 20:49:27 | INFO     | ALGORITHM        | Recommendation for 'yogurt': k=10 sort=lift min=20 neighbours=146 returned=10 time=0.000525s
+2026-12-10 20:49:27 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=cooccurrence min=1 neighbours=152 returned=10 time=0.000695s
+2026-12-10 20:49:27 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=confidence min=1 neighbours=152 returned=10 time=0.000545s
+2026-12-10 20:49:27 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=lift min=20 neighbours=152 returned=10 time=0.000544s
+2026-12-10 20:49:27 | INFO     | ALGORITHM        | Recommendation for 'sausage': k=10 sort=cooccurrence min=1 neighbours=145 returned=10 time=0.000620s
+2026-12-10 20:49:27 | INFO     | ALGORITHM        | Recommendation for 'sausage': k=10 sort=confidence min=1 neighbours=145 returned=10 time=0.000573s
+2026-12-10 20:49:27 | INFO     | ALGORITHM        | Recommendation for 'sausage': k=10 sort=lift min=20 neighbours=145 returned=10 time=0.000529s
+2026-12-10 20:49:27 | INFO     | EXPORT           | Exported 120 rows to recommendations.csv.
+2026-12-10 20:49:28 | INFO     | ALGORITHM        | Benchmark run on 4 data sizes.
+2026-12-10 20:49:28 | INFO     | EXPORT           | Exported 4 rows to graph_build_benchmark.csv.
+2026-12-10 20:49:28 | INFO     | ALGORITHM        | Binary matrix built: 14963 baskets x 167 items.
+2026-12-10 20:49:29 | INFO     | EXPORT           | Exported 14963 rows to ai_ready_basket_matrix.csv.
+2026-12-10 20:49:29 | INFO     | CHART            | Saved chart 01_top_items.png (300 DPI).
+2026-12-10 20:49:29 | INFO     | CHART            | Saved chart 02_monthly_basket_activity.png (300 DPI).
+2026-12-10 20:49:30 | INFO     | CHART            | Saved chart 03_top_members.png (300 DPI).
+2026-12-10 20:49:30 | INFO     | CHART            | Saved chart 04_basket_size_distribution.png (300 DPI).
+2026-12-10 20:49:30 | INFO     | CHART            | Saved chart 05_item_combinations.png (300 DPI).
+2026-12-10 20:49:31 | INFO     | CHART            | Saved chart 06_cooccurrence_network.png (300 DPI).
+2026-12-10 20:49:31 | INFO     | CHART            | Saved chart 07_strongest_relationships_network.png (300 DPI).
+2026-12-10 20:49:32 | INFO     | CHART            | Saved chart 08_whole_milk_monthly_trend.png (300 DPI).
+2026-12-10 20:49:32 | INFO     | EXPORT           | Exported 11 rows to baseline_verification.csv.
+2026-12-10 20:49:52 | INFO     | STARTUP          | Schema ready at 'supermarket.db'.
+2026-12-10 20:49:52 | INFO     | STARTUP          | Existing database opened; data kept unchanged.
+2026-12-10 20:49:52 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-10 20:49:52 | INFO     | DATA_CLEAN       | mode=preserve raw=38765 retained=38765 rejected=0 duplicates=759 baskets=14963
+2026-12-10 20:49:52 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-10 20:49:53 | INFO     | DATA_CLEAN       | mode=remove raw=38765 retained=38006 rejected=0 duplicates=759 baskets=14963
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 38765 rows to cleaned_supermarket_data.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 0 rows to rejected_records.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 25 rows to cleaning_report.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 2 rows to duplicate_mode_comparison.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 4 rows to standardised_item_names.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 12 rows to overview_statistics.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 167 rows to item_popularity.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 10 rows to least_frequent_items.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 20 rows to member_activity_top20.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 24 rows to monthly_activity.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 2 rows to yearly_comparison.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 729 rows to daily_activity.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 9 rows to basket_size_distribution.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 10 rows to distinct_items_distribution.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 5 rows to largest_baskets.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 20 rows to repeat_purchases_top20.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 167 rows to repeat_purchase_by_item.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 8 rows to repeat_purchase_summary.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 24 rows to whole_milk_monthly_trend.csv.
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 20 rows to item_pairs_sql_top20.csv.
+2026-12-10 20:49:53 | INFO     | ALGORITHM        | Graph built: nodes=167 edges=6260 baskets=14963 load=0.0884s build=0.0394s
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 20 rows to graph_top_pairs.csv.
+2026-12-10 20:49:53 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.000881s
+2026-12-10 20:49:53 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=confidence min=1 neighbours=155 returned=10 time=0.000689s
+2026-12-10 20:49:53 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=lift min=20 neighbours=155 returned=10 time=0.000667s
+2026-12-10 20:49:53 | INFO     | ALGORITHM        | Recommendation for 'yogurt': k=10 sort=cooccurrence min=1 neighbours=146 returned=10 time=0.000618s
+2026-12-10 20:49:53 | INFO     | ALGORITHM        | Recommendation for 'yogurt': k=10 sort=confidence min=1 neighbours=146 returned=10 time=0.000637s
+2026-12-10 20:49:53 | INFO     | ALGORITHM        | Recommendation for 'yogurt': k=10 sort=lift min=20 neighbours=146 returned=10 time=0.000611s
+2026-12-10 20:49:53 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=cooccurrence min=1 neighbours=152 returned=10 time=0.000643s
+2026-12-10 20:49:53 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=confidence min=1 neighbours=152 returned=10 time=0.000641s
+2026-12-10 20:49:53 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=lift min=20 neighbours=152 returned=10 time=0.000556s
+2026-12-10 20:49:53 | INFO     | ALGORITHM        | Recommendation for 'sausage': k=10 sort=cooccurrence min=1 neighbours=145 returned=10 time=0.000612s
+2026-12-10 20:49:53 | INFO     | ALGORITHM        | Recommendation for 'sausage': k=10 sort=confidence min=1 neighbours=145 returned=10 time=0.000621s
+2026-12-10 20:49:53 | INFO     | ALGORITHM        | Recommendation for 'sausage': k=10 sort=lift min=20 neighbours=145 returned=10 time=0.000641s
+2026-12-10 20:49:53 | INFO     | EXPORT           | Exported 120 rows to recommendations.csv.
+2026-12-10 20:49:54 | INFO     | ALGORITHM        | Benchmark run on 4 data sizes.
+2026-12-10 20:49:54 | INFO     | EXPORT           | Exported 4 rows to graph_build_benchmark.csv.
+2026-12-10 20:49:55 | INFO     | ALGORITHM        | Binary matrix built: 14963 baskets x 167 items.
+2026-12-10 20:49:55 | INFO     | EXPORT           | Exported 14963 rows to ai_ready_basket_matrix.csv.
+2026-12-10 20:49:55 | INFO     | CHART            | Saved chart 01_top_items.png (300 DPI).
+2026-12-10 20:49:56 | INFO     | CHART            | Saved chart 02_monthly_basket_activity.png (300 DPI).
+2026-12-10 20:49:56 | INFO     | CHART            | Saved chart 03_top_members.png (300 DPI).
+2026-12-10 20:49:56 | INFO     | CHART            | Saved chart 04_basket_size_distribution.png (300 DPI).
+2026-12-10 20:49:57 | INFO     | CHART            | Saved chart 05_item_combinations.png (300 DPI).
+2026-12-10 20:49:57 | INFO     | CHART            | Saved chart 06_cooccurrence_network.png (300 DPI).
+2026-12-10 20:49:58 | INFO     | CHART            | Saved chart 07_strongest_relationships_network.png (300 DPI).
+2026-12-10 20:49:58 | INFO     | CHART            | Saved chart 08_whole_milk_monthly_trend.png (300 DPI).
+2026-12-10 20:49:58 | INFO     | EXPORT           | Exported 11 rows to baseline_verification.csv.
+2026-12-10 20:50:47 | INFO     | STARTUP          | Schema ready at 'supermarket.db'.
+2026-12-10 20:50:47 | INFO     | STARTUP          | Existing database opened; data kept unchanged.
+2026-12-10 20:51:00 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-10 20:51:00 | INFO     | DATA_CLEAN       | mode=preserve raw=38765 retained=38765 rejected=0 duplicates=759 baskets=14963
+2026-12-10 20:51:16 | INFO     | DB_QUERY         | Ran predefined query 'Q01 Overview totals' (1 rows).
+2026-12-10 20:51:25 | INFO     | CRUD_READ        | Viewed basket B1780-20150712.
+2026-12-10 20:51:32 | INFO     | FILTER           | Record search [No filters (all baskets)] returned 38006 rows.
+2026-12-10 20:51:35 | INFO     | ALGORITHM        | Graph built: nodes=167 edges=6260 baskets=14963 load=0.0817s build=0.1690s
+2026-12-10 20:51:35 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.001572s
+2026-12-10 20:52:28 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-10 20:52:28 | INFO     | DATA_CLEAN       | mode=preserve raw=38765 retained=38765 rejected=0 duplicates=759 baskets=14963
+2026-12-10 20:52:48 | INFO     | DB_QUERY         | Ran predefined query 'Q01 Overview totals' (1 rows).
+2026-12-10 20:53:00 | INFO     | CRUD_READ        | Viewed basket B1780-20150712.
+2026-12-10 20:53:11 | INFO     | FILTER           | Record search [No filters (all baskets)] returned 38006 rows.
+2026-12-10 20:53:18 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.001770s
+2026-12-10 20:54:09 | INFO     | STARTUP          | Schema ready at 'supermarket.db'.
+2026-12-10 20:54:09 | INFO     | STARTUP          | Existing database opened; data kept unchanged.
+2026-12-10 20:54:09 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-10 20:54:09 | INFO     | DATA_CLEAN       | mode=preserve raw=38765 retained=38765 rejected=0 duplicates=759 baskets=14963
+2026-12-10 20:54:09 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-10 20:54:09 | INFO     | DATA_CLEAN       | mode=remove raw=38765 retained=38006 rejected=0 duplicates=759 baskets=14963
+2026-12-10 20:54:09 | INFO     | EXPORT           | Exported 38765 rows to cleaned_supermarket_data.csv.
+2026-12-10 20:54:09 | INFO     | EXPORT           | Exported 0 rows to rejected_records.csv.
+2026-12-10 20:54:09 | INFO     | EXPORT           | Exported 25 rows to cleaning_report.csv.
+2026-12-10 20:54:09 | INFO     | EXPORT           | Exported 2 rows to duplicate_mode_comparison.csv.
+2026-12-10 20:54:09 | INFO     | EXPORT           | Exported 4 rows to standardised_item_names.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 12 rows to overview_statistics.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 167 rows to item_popularity.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 10 rows to least_frequent_items.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 20 rows to member_activity_top20.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 24 rows to monthly_activity.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 2 rows to yearly_comparison.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 729 rows to daily_activity.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 9 rows to basket_size_distribution.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 10 rows to distinct_items_distribution.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 5 rows to largest_baskets.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 20 rows to repeat_purchases_top20.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 167 rows to repeat_purchase_by_item.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 8 rows to repeat_purchase_summary.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 24 rows to whole_milk_monthly_trend.csv.
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 20 rows to item_pairs_sql_top20.csv.
+2026-12-10 20:54:10 | INFO     | ALGORITHM        | Graph built: nodes=167 edges=6260 baskets=14963 load=0.0942s build=0.0471s
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 20 rows to graph_top_pairs.csv.
+2026-12-10 20:54:10 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.000780s
+2026-12-10 20:54:10 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=confidence min=1 neighbours=155 returned=10 time=0.000593s
+2026-12-10 20:54:10 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=lift min=20 neighbours=155 returned=10 time=0.000490s
+2026-12-10 20:54:10 | INFO     | ALGORITHM        | Recommendation for 'yogurt': k=10 sort=cooccurrence min=1 neighbours=146 returned=10 time=0.000498s
+2026-12-10 20:54:10 | INFO     | ALGORITHM        | Recommendation for 'yogurt': k=10 sort=confidence min=1 neighbours=146 returned=10 time=0.000488s
+2026-12-10 20:54:10 | INFO     | ALGORITHM        | Recommendation for 'yogurt': k=10 sort=lift min=20 neighbours=146 returned=10 time=0.000490s
+2026-12-10 20:54:10 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=cooccurrence min=1 neighbours=152 returned=10 time=0.000611s
+2026-12-10 20:54:10 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=confidence min=1 neighbours=152 returned=10 time=0.000550s
+2026-12-10 20:54:10 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=lift min=20 neighbours=152 returned=10 time=0.000440s
+2026-12-10 20:54:10 | INFO     | ALGORITHM        | Recommendation for 'sausage': k=10 sort=cooccurrence min=1 neighbours=145 returned=10 time=0.000522s
+2026-12-10 20:54:10 | INFO     | ALGORITHM        | Recommendation for 'sausage': k=10 sort=confidence min=1 neighbours=145 returned=10 time=0.000489s
+2026-12-10 20:54:10 | INFO     | ALGORITHM        | Recommendation for 'sausage': k=10 sort=lift min=20 neighbours=145 returned=10 time=0.000430s
+2026-12-10 20:54:10 | INFO     | EXPORT           | Exported 120 rows to recommendations.csv.
+2026-12-10 20:54:11 | INFO     | ALGORITHM        | Benchmark run on 4 data sizes.
+2026-12-10 20:54:11 | INFO     | EXPORT           | Exported 4 rows to graph_build_benchmark.csv.
+2026-12-10 20:54:11 | INFO     | ALGORITHM        | Binary matrix built: 14963 baskets x 167 items.
+2026-12-10 20:54:12 | INFO     | EXPORT           | Exported 14963 rows to ai_ready_basket_matrix.csv.
+2026-12-10 20:54:12 | INFO     | CHART            | Saved chart 01_top_items.png (300 DPI).
+2026-12-10 20:54:12 | INFO     | CHART            | Saved chart 02_monthly_basket_activity.png (300 DPI).
+2026-12-10 20:54:13 | INFO     | CHART            | Saved chart 03_top_members.png (300 DPI).
+2026-12-10 20:54:13 | INFO     | CHART            | Saved chart 04_basket_size_distribution.png (300 DPI).
+2026-12-10 20:54:13 | INFO     | CHART            | Saved chart 05_item_combinations.png (300 DPI).
+2026-12-10 20:54:14 | INFO     | CHART            | Saved chart 06_cooccurrence_network.png (300 DPI).
+2026-12-10 20:54:14 | INFO     | CHART            | Saved chart 07_strongest_relationships_network.png (300 DPI).
+2026-12-10 20:54:15 | INFO     | CHART            | Saved chart 08_whole_milk_monthly_trend.png (300 DPI).
+2026-12-10 20:54:15 | INFO     | EXPORT           | Exported 11 rows to baseline_verification.csv.
+2026-12-10 20:59:56 | INFO     | STARTUP          | Schema ready at 'supermarket.db'.
+2026-12-10 20:59:56 | INFO     | STARTUP          | Existing database opened; data kept unchanged.
+2026-12-10 20:59:56 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-10 20:59:56 | INFO     | DATA_CLEAN       | mode=preserve raw=38765 retained=38765 rejected=0 duplicates=759 baskets=14963
+2026-12-10 20:59:56 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-10 20:59:56 | INFO     | DATA_CLEAN       | mode=remove raw=38765 retained=38006 rejected=0 duplicates=759 baskets=14963
+2026-12-10 20:59:56 | INFO     | EXPORT           | Exported 38765 rows to cleaned_supermarket_data.csv.
+2026-12-10 20:59:56 | INFO     | EXPORT           | Exported 0 rows to rejected_records.csv.
+2026-12-10 20:59:56 | INFO     | EXPORT           | Exported 25 rows to cleaning_report.csv.
+2026-12-10 20:59:56 | INFO     | EXPORT           | Exported 2 rows to duplicate_mode_comparison.csv.
+2026-12-10 20:59:56 | INFO     | EXPORT           | Exported 4 rows to standardised_item_names.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 12 rows to overview_statistics.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 167 rows to item_popularity.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 10 rows to least_frequent_items.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 20 rows to member_activity_top20.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 24 rows to monthly_activity.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 2 rows to yearly_comparison.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 729 rows to daily_activity.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 9 rows to basket_size_distribution.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 10 rows to distinct_items_distribution.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 5 rows to largest_baskets.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 20 rows to repeat_purchases_top20.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 167 rows to repeat_purchase_by_item.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 8 rows to repeat_purchase_summary.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 24 rows to whole_milk_monthly_trend.csv.
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 20 rows to item_pairs_sql_top20.csv.
+2026-12-10 20:59:57 | INFO     | ALGORITHM        | Graph built: nodes=167 edges=6260 baskets=14963 load=0.1096s build=0.0496s
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 20 rows to graph_top_pairs.csv.
+2026-12-10 20:59:57 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.000906s
+2026-12-10 20:59:57 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=confidence min=1 neighbours=155 returned=10 time=0.000752s
+2026-12-10 20:59:57 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=lift min=20 neighbours=155 returned=10 time=0.000605s
+2026-12-10 20:59:57 | INFO     | ALGORITHM        | Recommendation for 'yogurt': k=10 sort=cooccurrence min=1 neighbours=146 returned=10 time=0.000673s
+2026-12-10 20:59:57 | INFO     | ALGORITHM        | Recommendation for 'yogurt': k=10 sort=confidence min=1 neighbours=146 returned=10 time=0.000868s
+2026-12-10 20:59:57 | INFO     | ALGORITHM        | Recommendation for 'yogurt': k=10 sort=lift min=20 neighbours=146 returned=10 time=0.000604s
+2026-12-10 20:59:57 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=cooccurrence min=1 neighbours=152 returned=10 time=0.000665s
+2026-12-10 20:59:57 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=confidence min=1 neighbours=152 returned=10 time=0.000724s
+2026-12-10 20:59:57 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=lift min=20 neighbours=152 returned=10 time=0.000568s
+2026-12-10 20:59:57 | INFO     | ALGORITHM        | Recommendation for 'sausage': k=10 sort=cooccurrence min=1 neighbours=145 returned=10 time=0.000617s
+2026-12-10 20:59:57 | INFO     | ALGORITHM        | Recommendation for 'sausage': k=10 sort=confidence min=1 neighbours=145 returned=10 time=0.000729s
+2026-12-10 20:59:57 | INFO     | ALGORITHM        | Recommendation for 'sausage': k=10 sort=lift min=20 neighbours=145 returned=10 time=0.000539s
+2026-12-10 20:59:57 | INFO     | EXPORT           | Exported 120 rows to recommendations.csv.
+2026-12-10 20:59:58 | INFO     | ALGORITHM        | Benchmark run on 4 data sizes.
+2026-12-10 20:59:58 | INFO     | EXPORT           | Exported 4 rows to graph_build_benchmark.csv.
+2026-12-10 20:59:59 | INFO     | ALGORITHM        | Binary matrix built: 14963 baskets x 167 items.
+2026-12-10 20:59:59 | INFO     | EXPORT           | Exported 14963 rows to ai_ready_basket_matrix.csv.
+2026-12-10 20:59:59 | INFO     | CHART            | Saved chart 01_top_items.png (300 DPI).
+2026-12-10 21:00:00 | INFO     | CHART            | Saved chart 02_monthly_basket_activity.png (300 DPI).
+2026-12-10 21:00:00 | INFO     | CHART            | Saved chart 03_top_members.png (300 DPI).
+2026-12-10 21:00:00 | INFO     | CHART            | Saved chart 04_basket_size_distribution.png (300 DPI).
+2026-12-10 21:00:01 | INFO     | CHART            | Saved chart 05_item_combinations.png (300 DPI).
+2026-12-10 21:00:01 | INFO     | CHART            | Saved chart 06_cooccurrence_network.png (300 DPI).
+2026-12-10 21:00:02 | INFO     | CHART            | Saved chart 07_strongest_relationships_network.png (300 DPI).
+2026-12-10 21:00:02 | INFO     | CHART            | Saved chart 08_whole_milk_monthly_trend.png (300 DPI).
+2026-12-10 21:00:02 | INFO     | EXPORT           | Exported 11 rows to baseline_verification.csv.
+2026-12-12 16:40:05 | INFO     | STARTUP          | Schema ready at 'supermarket.db'.
+2026-12-12 16:40:05 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-12 16:40:05 | INFO     | DATA_CLEAN       | mode=preserve raw=38765 retained=38765 rejected=0 duplicates=759 baskets=14963
+2026-12-12 16:40:06 | INFO     | DATA_IMPORT      | Imported 'Supermarket_dataset_PAI.csv' (preserve mode): {'members': 3898, 'items': 167, 'transactions': 14963, 'basket_items': 38006, 'observed_records': 38765}
+2026-12-12 16:40:23 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-12 16:40:23 | INFO     | DATA_CLEAN       | mode=preserve raw=38765 retained=38765 rejected=0 duplicates=759 baskets=14963
+2026-12-12 16:40:43 | INFO     | DB_QUERY         | Ran predefined query 'Q01 Overview totals' (1 rows).
+2026-12-12 16:40:55 | INFO     | CRUD_READ        | Viewed basket B1780-20150712.
+2026-12-12 16:41:06 | INFO     | FILTER           | Record search [No filters (all baskets)] returned 38006 rows.
+2026-12-12 16:41:14 | INFO     | ALGORITHM        | Graph built: nodes=167 edges=6260 baskets=14963 load=0.0555s build=0.1238s
+2026-12-12 16:41:14 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.001239s
+2026-12-12 16:41:49 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.002101s
+2026-12-12 16:42:31 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.001251s
+2026-12-12 16:42:48 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.001046s
+2026-12-12 16:43:02 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.001277s
+2026-12-12 16:43:06 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=lift min=20 neighbours=155 returned=10 time=0.001146s
+2026-12-12 16:44:10 | INFO     | STARTUP          | Schema ready at 'evidence.db'.
+2026-12-12 16:44:10 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-12 16:44:10 | INFO     | DATA_CLEAN       | mode=preserve raw=38765 retained=38765 rejected=0 duplicates=759 baskets=14963
+2026-12-12 16:44:10 | INFO     | DATA_IMPORT      | Imported 'Supermarket_dataset_PAI.csv' (preserve mode): {'members': 3898, 'items': 167, 'transactions': 14963, 'basket_items': 38006, 'observed_records': 38765}
+2026-12-12 16:44:10 | INFO     | EXPORT           | Exported 38765 rows to cleaned_supermarket_data.csv.
+2026-12-12 16:44:10 | INFO     | EXPORT           | Exported 0 rows to rejected_records.csv.
+2026-12-12 16:44:10 | INFO     | EXPORT           | Exported 25 rows to cleaning_report.csv.
+2026-12-12 16:44:10 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-12 16:44:11 | INFO     | DATA_CLEAN       | mode=remove raw=38765 retained=38006 rejected=0 duplicates=759 baskets=14963
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 2 rows to duplicate_mode_comparison.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 4 rows to standardised_item_names.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 12 rows to overview_statistics.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 167 rows to item_popularity.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 10 rows to least_frequent_items.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 20 rows to member_activity_top20.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 24 rows to monthly_activity.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 2 rows to yearly_comparison.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 729 rows to daily_activity.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 9 rows to basket_size_distribution.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 10 rows to distinct_items_distribution.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 5 rows to largest_baskets.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 20 rows to repeat_purchases_top20.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 167 rows to repeat_purchase_by_item.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 8 rows to repeat_purchase_summary.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 20 rows to item_pairs_sql_top20.csv.
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 24 rows to whole_milk_monthly_trend.csv.
+2026-12-12 16:44:11 | INFO     | ALGORITHM        | Graph built: nodes=167 edges=6260 baskets=14963 load=0.0888s build=0.0365s
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 20 rows to graph_top_pairs.csv.
+2026-12-12 16:44:11 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.000698s
+2026-12-12 16:44:11 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=confidence min=1 neighbours=155 returned=10 time=0.000611s
+2026-12-12 16:44:11 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=lift min=20 neighbours=155 returned=10 time=0.000469s
+2026-12-12 16:44:11 | INFO     | ALGORITHM        | Recommendation for 'other vegetables': k=10 sort=cooccurrence min=1 neighbours=153 returned=10 time=0.000521s
+2026-12-12 16:44:11 | INFO     | ALGORITHM        | Recommendation for 'other vegetables': k=10 sort=confidence min=1 neighbours=153 returned=10 time=0.000559s
+2026-12-12 16:44:11 | INFO     | ALGORITHM        | Recommendation for 'other vegetables': k=10 sort=lift min=20 neighbours=153 returned=10 time=0.000518s
+2026-12-12 16:44:11 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=cooccurrence min=1 neighbours=152 returned=10 time=0.000705s
+2026-12-12 16:44:11 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=confidence min=1 neighbours=152 returned=10 time=0.000477s
+2026-12-12 16:44:11 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=lift min=20 neighbours=152 returned=10 time=0.000459s
+2026-12-12 16:44:11 | INFO     | ALGORITHM        | Recommendation for 'soda': k=10 sort=cooccurrence min=1 neighbours=150 returned=10 time=0.000767s
+2026-12-12 16:44:11 | INFO     | ALGORITHM        | Recommendation for 'soda': k=10 sort=confidence min=1 neighbours=150 returned=10 time=0.000691s
+2026-12-12 16:44:11 | INFO     | ALGORITHM        | Recommendation for 'soda': k=10 sort=lift min=20 neighbours=150 returned=10 time=0.000539s
+2026-12-12 16:44:11 | INFO     | EXPORT           | Exported 120 rows to recommendations.csv.
+2026-12-12 16:44:12 | INFO     | ALGORITHM        | Benchmark run on 4 data sizes.
+2026-12-12 16:44:12 | INFO     | EXPORT           | Exported 4 rows to graph_build_benchmark.csv.
+2026-12-12 16:44:12 | INFO     | ALGORITHM        | Binary matrix built: 14963 baskets x 167 items.
+2026-12-12 16:44:13 | INFO     | EXPORT           | Exported 14963 rows to ai_ready_basket_matrix.csv.
+2026-12-12 16:44:13 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.000934s
+2026-12-12 16:44:13 | INFO     | CHART            | Saved chart 01_top_items.png (300 DPI).
+2026-12-12 16:44:13 | INFO     | CHART            | Saved chart 02_monthly_basket_activity.png (300 DPI).
+2026-12-12 16:44:14 | INFO     | CHART            | Saved chart 03_top_members.png (300 DPI).
+2026-12-12 16:44:14 | INFO     | CHART            | Saved chart 04_basket_size_distribution.png (300 DPI).
+2026-12-12 16:44:14 | INFO     | CHART            | Saved chart 05_item_combinations.png (300 DPI).
+2026-12-12 16:44:14 | INFO     | CHART            | Saved chart 06_cooccurrence_network.png (300 DPI).
+2026-12-12 16:44:15 | INFO     | CHART            | Saved chart 07_strongest_relationships_network.png (300 DPI).
+2026-12-12 16:44:15 | INFO     | CHART            | Saved chart 08_whole_milk_monthly_trend.png (300 DPI).
+2026-12-12 16:44:15 | INFO     | EXPORT           | Exported 33 rows to baseline_verification.csv.
+2026-12-12 16:50:52 | INFO     | STARTUP          | Schema ready at 'supermarket.db'.
+2026-12-12 16:50:52 | INFO     | STARTUP          | Existing database opened; data kept unchanged.
+2026-12-12 16:52:27 | INFO     | STARTUP          | Schema ready at 'evidence.db'.
+2026-12-12 16:52:27 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-12 16:52:27 | INFO     | DATA_CLEAN       | mode=preserve raw=38765 retained=38765 rejected=0 duplicates=759 baskets=14963
+2026-12-12 16:52:27 | INFO     | DATA_IMPORT      | Imported 'Supermarket_dataset_PAI.csv' (preserve mode): {'members': 3898, 'items': 167, 'transactions': 14963, 'basket_items': 38006, 'observed_records': 38765}
+2026-12-12 16:52:27 | INFO     | EXPORT           | Exported 38765 rows to cleaned_supermarket_data.csv.
+2026-12-12 16:52:27 | INFO     | EXPORT           | Exported 0 rows to rejected_records.csv.
+2026-12-12 16:52:27 | INFO     | EXPORT           | Exported 25 rows to cleaning_report.csv.
+2026-12-12 16:52:27 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-12 16:52:27 | INFO     | DATA_CLEAN       | mode=remove raw=38765 retained=38006 rejected=0 duplicates=759 baskets=14963
+2026-12-12 16:52:27 | INFO     | EXPORT           | Exported 2 rows to duplicate_mode_comparison.csv.
+2026-12-12 16:52:27 | INFO     | EXPORT           | Exported 4 rows to standardised_item_names.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 12 rows to overview_statistics.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 167 rows to item_popularity.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 10 rows to least_frequent_items.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 20 rows to member_activity_top20.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 24 rows to monthly_activity.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 2 rows to yearly_comparison.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 729 rows to daily_activity.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 9 rows to basket_size_distribution.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 10 rows to distinct_items_distribution.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 5 rows to largest_baskets.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 20 rows to repeat_purchases_top20.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 167 rows to repeat_purchase_by_item.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 8 rows to repeat_purchase_summary.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 20 rows to item_pairs_sql_top20.csv.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 24 rows to whole_milk_monthly_trend.csv.
+2026-12-12 16:52:28 | INFO     | ALGORITHM        | Graph built: nodes=167 edges=6260 baskets=14963 load=0.0816s build=0.0359s
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 20 rows to graph_top_pairs.csv.
+2026-12-12 16:52:28 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.000644s
+2026-12-12 16:52:28 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=confidence min=1 neighbours=155 returned=10 time=0.000484s
+2026-12-12 16:52:28 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=lift min=20 neighbours=155 returned=10 time=0.000410s
+2026-12-12 16:52:28 | INFO     | ALGORITHM        | Recommendation for 'other vegetables': k=10 sort=cooccurrence min=1 neighbours=153 returned=10 time=0.000536s
+2026-12-12 16:52:28 | INFO     | ALGORITHM        | Recommendation for 'other vegetables': k=10 sort=confidence min=1 neighbours=153 returned=10 time=0.000493s
+2026-12-12 16:52:28 | INFO     | ALGORITHM        | Recommendation for 'other vegetables': k=10 sort=lift min=20 neighbours=153 returned=10 time=0.000393s
+2026-12-12 16:52:28 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=cooccurrence min=1 neighbours=152 returned=10 time=0.000531s
+2026-12-12 16:52:28 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=confidence min=1 neighbours=152 returned=10 time=0.000540s
+2026-12-12 16:52:28 | INFO     | ALGORITHM        | Recommendation for 'rolls/buns': k=10 sort=lift min=20 neighbours=152 returned=10 time=0.000445s
+2026-12-12 16:52:28 | INFO     | ALGORITHM        | Recommendation for 'soda': k=10 sort=cooccurrence min=1 neighbours=150 returned=10 time=0.000488s
+2026-12-12 16:52:28 | INFO     | ALGORITHM        | Recommendation for 'soda': k=10 sort=confidence min=1 neighbours=150 returned=10 time=0.000479s
+2026-12-12 16:52:28 | INFO     | ALGORITHM        | Recommendation for 'soda': k=10 sort=lift min=20 neighbours=150 returned=10 time=0.000488s
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 120 rows to recommendations.csv.
+2026-12-12 16:52:28 | INFO     | ALGORITHM        | Benchmark run on 4 data sizes.
+2026-12-12 16:52:28 | INFO     | EXPORT           | Exported 4 rows to graph_build_benchmark.csv.
+2026-12-12 16:52:29 | INFO     | ALGORITHM        | Binary matrix built: 14963 baskets x 167 items.
+2026-12-12 16:52:29 | INFO     | EXPORT           | Exported 14963 rows to ai_ready_basket_matrix.csv.
+2026-12-12 16:52:29 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.001047s
+2026-12-12 16:52:30 | INFO     | CHART            | Saved chart 01_top_items.png (300 DPI).
+2026-12-12 16:52:30 | INFO     | CHART            | Saved chart 02_monthly_basket_activity.png (300 DPI).
+2026-12-12 16:52:30 | INFO     | CHART            | Saved chart 03_top_members.png (300 DPI).
+2026-12-12 16:52:30 | INFO     | CHART            | Saved chart 04_basket_size_distribution.png (300 DPI).
+2026-12-12 16:52:31 | INFO     | CHART            | Saved chart 05_item_combinations.png (300 DPI).
+2026-12-12 16:52:31 | INFO     | CHART            | Saved chart 06_cooccurrence_network.png (300 DPI).
+2026-12-12 16:52:31 | INFO     | CHART            | Saved chart 07_strongest_relationships_network.png (300 DPI).
+2026-12-12 16:52:32 | INFO     | CHART            | Saved chart 08_whole_milk_monthly_trend.png (300 DPI).
+2026-12-12 16:52:32 | INFO     | EXPORT           | Exported 33 rows to baseline_verification.csv.
+2026-12-12 16:52:38 | INFO     | STARTUP          | Schema ready at 'supermarket.db'.
+2026-12-12 16:52:38 | INFO     | STARTUP          | Existing database opened; data kept unchanged.
+2026-12-12 16:52:57 | INFO     | DATA_LOAD        | Loaded 'Supermarket_dataset_PAI.csv' (38765 rows, encoding=utf-8-sig).
+2026-12-12 16:52:57 | INFO     | DATA_CLEAN       | mode=preserve raw=38765 retained=38765 rejected=0 duplicates=759 baskets=14963
+2026-12-12 16:53:17 | INFO     | DB_QUERY         | Ran predefined query 'Q01 Overview totals' (1 rows).
+2026-12-12 16:53:29 | INFO     | CRUD_READ        | Viewed basket B1780-20150712.
+2026-12-12 16:53:40 | INFO     | FILTER           | Record search [No filters (all baskets)] returned 38006 rows.
+2026-12-12 16:53:48 | INFO     | ALGORITHM        | Graph built: nodes=167 edges=6260 baskets=14963 load=0.0587s build=0.1285s
+2026-12-12 16:53:48 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.001676s
+2026-12-12 16:54:19 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=cooccurrence min=1 neighbours=155 returned=10 time=0.001198s
+2026-12-12 16:54:23 | INFO     | ALGORITHM        | Recommendation for 'whole milk': k=10 sort=lift min=20 neighbours=155 returned=10 time=0.001130s

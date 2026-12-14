@@ -1,0 +1,168 @@
+item_name,buyers,repeat_buyers,repeat_buyer_percentage,average_dates_per_buyer
+whole milk,1786,459,25.7,1.323
+other vegetables,1468,316,21.53,1.245
+rolls/buns,1363,249,18.27,1.208
+soda,1222,206,16.86,1.189
+yogurt,1103,163,14.78,1.165
+root vegetables,899,126,14.02,1.158
+sausage,803,98,12.2,1.125
+tropical fruit,911,94,10.32,1.113
+pastry,692,75,10.84,1.118
+citrus fruit,723,69,9.54,1.1
+bottled water,833,69,8.28,1.09
+pip fruit,665,62,9.32,1.104
+canned beer,644,57,8.85,1.09
+bottled beer,619,54,8.72,1.095
+shopping bags,656,51,7.77,1.085
+whipped/sour cream,603,48,7.96,1.085
+beef,466,40,8.58,1.09
+newspapers,545,37,6.79,1.068
+pork,516,36,6.98,1.076
+domestic eggs,519,35,6.74,1.069
+curd,471,33,7.01,1.07
+butter,493,33,6.69,1.069
+brown bread,530,32,6.04,1.062
+frankfurter,536,29,5.41,1.054
+margarine,456,26,5.7,1.057
+chicken,392,24,6.12,1.064
+coffee,448,24,5.36,1.056
+fruit/vegetable juice,487,21,4.31,1.045
+frozen vegetables,400,19,4.75,1.048
+chocolate,337,16,4.75,1.047
+dessert,337,16,4.75,1.047
+berries,311,15,4.82,1.048
+uht-milk,306,14,4.58,1.046
+hamburger meat,313,14,4.47,1.045
+napkins,317,14,4.42,1.044
+white bread,346,13,3.76,1.038
+hard cheese,208,12,5.77,1.058
+long life bakery product,255,12,4.71,1.051
+specialty chocolate,228,11,4.82,1.048
+butter milk,253,10,3.95,1.04
+salty snack,270,10,3.7,1.041
+ham,247,9,3.64,1.036
+cream cheese,345,9,2.61,1.026
+sliced cheese,202,8,3.96,1.04
+waffles,269,8,2.97,1.03
+ice cream,220,7,3.18,1.032
+sugar,257,7,2.72,1.031
+cat food,171,6,3.51,1.035
+chewing gum,174,6,3.45,1.034
+oil,217,6,2.76,1.028
+misc. beverages,230,6,2.61,1.026
+beverages,242,6,2.48,1.025
+frozen meals,245,6,2.45,1.024
+onions,297,6,2.02,1.02
+condensed milk,93,5,5.38,1.054
+herbs,153,5,3.27,1.033
+candy,210,5,2.38,1.024
+seasonal products,101,4,3.96,1.05
+meat,248,4,1.61,1.016
+cake bar,89,3,3.37,1.034
+pasta,118,3,2.54,1.025
+packaged fruit/vegetables,124,3,2.42,1.024
+pickled vegetables,130,3,2.31,1.031
+flour,142,3,2.11,1.028
+soft cheese,147,3,2.04,1.02
+white wine,172,3,1.74,1.017
+specialty bar,205,3,1.46,1.02
+liver loaf,48,2,4.17,1.042
+flower (seeds),67,2,2.99,1.03
+photo/film,77,2,2.6,1.026
+turkey,78,2,2.56,1.026
+canned vegetables,80,2,2.5,1.025
+roll products,80,2,2.5,1.025
+frozen dessert,90,2,2.22,1.022
+spread cheese,98,2,2.04,1.02
+detergent,127,2,1.57,1.016
+dishes,133,2,1.5,1.015
+processed cheese,150,2,1.33,1.013
+red/blush wine,155,2,1.29,1.013
+grapes,214,2,0.93,1.009
+pudding powder,16,1,6.25,1.063
+potato products,22,1,4.55,1.045
+light bulbs,28,1,3.57,1.036
+spices,39,1,2.56,1.026
+popcorn,47,1,2.13,1.021
+vinegar,50,1,2.0,1.02
+specialty cheese,71,1,1.41,1.014
+cling film/bags,73,1,1.37,1.014
+mayonnaise,74,1,1.35,1.014
+mustard,91,1,1.1,1.011
+frozen fish,101,1,0.99,1.01
+pot plants,116,1,0.86,1.009
+semi-finished bread,141,1,0.71,1.007
+hygiene articles,204,1,0.49,1.005
+abrasive cleaner,22,0,0.0,1.0
+artif. sweetener,29,0,0.0,1.0
+baby cosmetics,3,0,0.0,1.0
+bags,4,0,0.0,1.0
+baking powder,121,0,0.0,1.0
+bathroom cleaner,17,0,0.0,1.0
+brandy,38,0,0.0,1.0
+candles,66,0,0.0,1.0
+canned fish,115,0,0.0,1.0
+canned fruit,21,0,0.0,1.0
+cereals,42,0,0.0,1.0
+chocolate marshmallow,60,0,0.0,1.0
+cleaner,31,0,0.0,1.0
+cocoa drinks,16,0,0.0,1.0
+cooking chocolate,15,0,0.0,1.0
+cookware,17,0,0.0,1.0
+cream,12,0,0.0,1.0
+curd cheese,46,0,0.0,1.0
+decalcifier,9,0,0.0,1.0
+dental care,33,0,0.0,1.0
+dish cleaner,73,0,0.0,1.0
+dog food,67,0,0.0,1.0
+female sanitary products,40,0,0.0,1.0
+finished products,64,0,0.0,1.0
+fish,29,0,0.0,1.0
+flower soil/fertilizer,16,0,0.0,1.0
+frozen chicken,5,0,0.0,1.0
+frozen fruits,11,0,0.0,1.0
+frozen potato products,72,0,0.0,1.0
+hair spray,9,0,0.0,1.0
+honey,13,0,0.0,1.0
+house keeping products,45,0,0.0,1.0
+instant coffee,59,0,0.0,1.0
+instant food products,60,0,0.0,1.0
+jam,34,0,0.0,1.0
+ketchup,32,0,0.0,1.0
+kitchen towels,30,0,0.0,1.0
+kitchen utensil,1,0,0.0,1.0
+liqueur,9,0,0.0,1.0
+liquor,103,0,0.0,1.0
+liquor (appetizer),67,0,0.0,1.0
+make up remover,5,0,0.0,1.0
+male cosmetics,37,0,0.0,1.0
+meat spreads,35,0,0.0,1.0
+nut snack,22,0,0.0,1.0
+nuts/prunes,33,0,0.0,1.0
+organic products,10,0,0.0,1.0
+organic sausage,22,0,0.0,1.0
+pet care,85,0,0.0,1.0
+preservation products,1,0,0.0,1.0
+prosecco,19,0,0.0,1.0
+ready soups,15,0,0.0,1.0
+rice,49,0,0.0,1.0
+rubbing alcohol,5,0,0.0,1.0
+rum,32,0,0.0,1.0
+salad dressing,6,0,0.0,1.0
+salt,89,0,0.0,1.0
+sauces,44,0,0.0,1.0
+skin care,20,0,0.0,1.0
+snack products,27,0,0.0,1.0
+soap,20,0,0.0,1.0
+softener,41,0,0.0,1.0
+soups,48,0,0.0,1.0
+sparkling wine,46,0,0.0,1.0
+specialty fat,29,0,0.0,1.0
+specialty vegetables,11,0,0.0,1.0
+sweet spreads,68,0,0.0,1.0
+syrup,21,0,0.0,1.0
+tea,27,0,0.0,1.0
+tidbits,22,0,0.0,1.0
+toilet cleaner,5,0,0.0,1.0
+whisky,8,0,0.0,1.0
+zwieback,60,0,0.0,1.0
