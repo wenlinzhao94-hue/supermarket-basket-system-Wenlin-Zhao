@@ -1,0 +1,39 @@
+{
+  "paths": {
+    "default_csv": "data/Supermarket_dataset_PAI.csv",
+    "uploads_dir": "data/uploads",
+    "database": "database/supermarket.db",
+    "schema": "database/schema.sql",
+    "example_queries": "database/example_queries.sql",
+    "backups_dir": "database/backups",
+    "exports_dir": "exports",
+    "charts_dir": "charts",
+    "logs_dir": "logs",
+    "evidence_dir": "evidence"
+  },
+  "logging": {
+    "level": "INFO",
+    "file_name": "activity.log",
+    "max_bytes": 1000000,
+    "backup_count": 3
+  },
+  "cleaning": {
+    "duplicate_mode": "preserve",
+    "source_date_format": "%d-%m-%Y"
+  },
+  "analysis": {
+    "default_top_k": 10,
+    "min_cooccurrence": 1,
+    "network_top_k": 10,
+    "sql_result_row_limit": 1000
+  },
+  "charts": {
+    "dpi": 300,
+    "figure_width": 10,
+    "figure_height": 6,
+    "primary_colour": "#257de0",
+    "secondary_colour": "#f47230",
+    "text_colour": "#191919",
+    "muted_colour": "#666666"
+  }
+}
